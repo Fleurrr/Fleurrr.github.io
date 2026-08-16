@@ -97,28 +97,29 @@ footer {
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 330px;
+  grid-template-columns: minmax(0, 1fr) 300px;
   gap: clamp(36px, 6vw, 68px);
-  align-items: center;
-  min-height: 620px;
+  align-items: end;
+  min-height: 500px;
   padding: 56px 0 52px;
 }
 
 .hero-side {
   display: grid;
-  gap: 18px;
-  align-self: center;
+  gap: 16px;
+  align-self: end;
 }
 
 .portrait-frame {
   position: relative;
-  width: 100%;
+  width: min(100%, 230px);
   aspect-ratio: 4 / 5;
   margin: 0;
   overflow: hidden;
   border: 1px solid rgba(23, 33, 51, 0.14);
   background: #dbe4ed;
-  box-shadow: 0 24px 60px rgba(23, 33, 51, 0.13);
+  box-shadow: 0 16px 40px rgba(23, 33, 51, 0.11);
+  justify-self: end;
 }
 
 .portrait-frame::after {
@@ -550,9 +551,14 @@ footer p {
   }
 
   .hero-side {
-    grid-template-columns: minmax(240px, 320px) minmax(0, 1fr);
+    grid-template-columns: 220px minmax(0, 1fr);
     max-width: 760px;
     align-items: end;
+  }
+
+  .portrait-frame {
+    width: 220px;
+    justify-self: start;
   }
 
   .status-card {
@@ -593,7 +599,12 @@ footer p {
 
   .hero-side {
     grid-template-columns: 1fr;
-    width: min(100%, 340px);
+    width: 100%;
+  }
+
+  .portrait-frame {
+    width: 210px;
+    justify-self: start;
   }
 
   h1 {
