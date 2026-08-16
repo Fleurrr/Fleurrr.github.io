@@ -97,11 +97,45 @@ footer {
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 300px;
+  grid-template-columns: minmax(0, 1fr) 330px;
   gap: clamp(36px, 6vw, 68px);
-  align-items: end;
-  min-height: 500px;
+  align-items: center;
+  min-height: 620px;
   padding: 56px 0 52px;
+}
+
+.hero-side {
+  display: grid;
+  gap: 18px;
+  align-self: center;
+}
+
+.portrait-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgba(23, 33, 51, 0.14);
+  background: #dbe4ed;
+  box-shadow: 0 24px 60px rgba(23, 33, 51, 0.13);
+}
+
+.portrait-frame::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 42%;
+  height: 4px;
+  background: var(--gold);
+  content: "";
+}
+
+.portrait-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .eyebrow,
@@ -515,6 +549,12 @@ footer p {
     padding-top: 64px;
   }
 
+  .hero-side {
+    grid-template-columns: minmax(240px, 320px) minmax(0, 1fr);
+    max-width: 760px;
+    align-items: end;
+  }
+
   .status-card {
     max-width: 560px;
   }
@@ -549,6 +589,11 @@ footer p {
 
   .hero {
     padding: 52px 0;
+  }
+
+  .hero-side {
+    grid-template-columns: 1fr;
+    width: min(100%, 340px);
   }
 
   h1 {
