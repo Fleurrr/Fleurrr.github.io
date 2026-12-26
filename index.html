@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ze Huang is a PhD candidate at Fudan University working on embodied AI, world models, and robot learning.">
+  <meta name="author" content="Ze Huang">
+  <title>Ze Huang | Fudan University</title>
+  <link rel="stylesheet" href="styles.css?v=plain-3">
+  <script src="humaniom.js?v=g1" defer></script>
+</head>
+<body>
+  <main id="top">
+    <header id="about">
+      <div class="identity">
+        <h1>Ze Huang <span lang="zh-Hans">黄泽</span></h1>
+        <nav aria-label="Contact and profiles">
+          <a href="mailto:zehuang23@m.fudan.edu.cn">zehuang23@m.fudan.edu.cn</a>
+          <a href="https://scholar.google.com/citations?user=kaRLOX4AAAAJ&amp;hl=zh-CN">Google Scholar</a>
+          <a href="https://github.com/Fleurrr">GitHub</a>
+        </nav>
+      </div>
+      <img class="portrait" src="assets/profile-ze-huang.webp" width="800" height="1000"
+           alt="Ze Huang" fetchpriority="high">
+      <div class="bio">
+        <p>
+          I’m a PhD candidate in Electronic Information at Fudan University’s
+          School of Data Science in Shanghai. I’ve interned at Huawei, NIO, and PHYMI.
+        </p>
+        <p id="research">
+          My research spans embodied AI, world models, and robot learning. I’ve also
+          worked on 3D vision, scene generation, and perception for autonomous driving.
+          My current focus is pretraining foundation models for embodied AI.
+        </p>
+        <p>
+          I expect to graduate in June 2027 and am <strong>looking for research and
+          engineering roles</strong> in robot learning, embodied AI, and multimodal foundation models.
+        </p>
+      </div>
+    </header>
+
+    <section id="technical-reports" aria-labelledby="reports-title">
+      <h2 id="reports-title">Technical Report Preview</h2>
+      <article id="openhumaniom" aria-labelledby="openhumaniom-title">
+        <a class="report-demo" href="assets/humaniom/long-horizon.mp4">
+          <span><img src="assets/humaniom/long-horizon.jpg" width="1280" height="720" alt=""></span>
+          G1 makes the bed, loads the washer, and fetches water in one continuous run.
+          <small>2 min 45 sec · 57-second replay</small>
+        </a>
+        <div id="humaniom">
+          <h3 id="openhumaniom-title">OpenHumaniom: A Foundation Model for Humanoid Robots</h3>
+          <p>
+            OpenHumaniom combines a video generator with a vision-language model.
+            Given camera views and an instruction, it jointly predicts future video
+            and the robot’s whole-body and hand movements.
+          </p>
+          <p>
+            Our four pretraining stages used over 150,000 hours of human and robot data
+            across more than 100 robot embodiments. We used 12.44 hours of demonstrations
+            for Unitree G1 post-training.
+          </p>
+          <p><strong>Core contributor</strong> to the data pipeline, pretraining, and pretraining infrastructure.</p>
+        </div>
+      </article>
+      <div class="report-demos">
+        <a class="report-demo" href="assets/humaniom/g1-switch.mp4">
+          <span><img src="assets/humaniom/g1-switch.jpg" width="1280" height="720" loading="lazy" alt=""></span>
+          Switching tasks on command
+        </a>
+        <a class="report-demo" href="assets/humaniom/bedding.mp4">
+          <span><img src="assets/humaniom/bedding.jpg" width="1280" height="720" loading="lazy" alt=""></span>
+          Straightening the duvet
+        </a>
+        <a class="report-demo" href="assets/humaniom/washer.mp4">
+          <span><img src="assets/humaniom/washer.jpg" width="1280" height="720" loading="lazy" alt=""></span>
+          Loading the washer
+        </a>
+        <a class="report-demo" href="assets/humaniom/fridge.mp4">
+          <span><img src="assets/humaniom/fridge.jpg" width="1280" height="720" loading="lazy" alt=""></span>
+          Fetching water from the fridge
+        </a>
+      </div>
+      <dialog class="demo-player" aria-labelledby="demo-title">
+        <form method="dialog">
+          <strong id="demo-title"></strong>
+          <button aria-label="Close video">×</button>
+        </form>
+        <video controls playsinline preload="none" aria-labelledby="demo-title"></video>
+      </dialog>
+    </section>
+
+    <section id="publications" aria-labelledby="publications-title">
+      <h2 id="publications-title">Publications</h2>
+      <p class="note">* Equal contribution</p>
+
+      <article id="prophrl">
+        <a class="pub-teaser" href="https://logosroboticsgroup.github.io/ProphRL/" target="_blank" rel="noreferrer" aria-label="Open the ProphRL project page">
+          <img src="assets/teasers/prophrl.webp" alt="ProphRL framework overview" width="1400" height="886" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h3><a href="https://logosroboticsgroup.github.io/ProphRL/" target="_blank" rel="noreferrer">Reinforcing Action Policies by Prophesying</a></h3>
+          <p class="authors">Jiahui Zhang*, <strong>Ze Huang*</strong>, Chun Gu, Zipei Ma, and Li Zhang</p>
+          <p class="resources">
+            <em><abbr title="AAAI Conference on Artificial Intelligence">AAAI</abbr> 2027</em>
+            <a href="https://logosroboticsgroup.github.io/ProphRL/" target="_blank" rel="noreferrer">Project</a>
+            <a href="https://arxiv.org/pdf/2511.20633" target="_blank" rel="noreferrer">PDF</a>
+            <a class="figure-link" href="assets/teasers/prophrl.webp">Figure</a>
+          </p>
+          <ul class="pub-keywords" aria-label="Research keywords">
+            <li>Action World Models</li>
+            <li>Large-Scale Pretraining</li>
+            <li>Reinforcement Learning</li>
+            <li>VLA Policy Post-Training</li>
+          </ul>
+        </div>
+      </article>
+
+      <article id="a2world">
+        <a class="pub-teaser" href="https://logosroboticsgroup.github.io/A2World/" target="_blank" rel="noreferrer" aria-label="Open the A2World project page">
+          <img src="assets/teasers/a2world.webp" alt="A2World framework overview" width="1400" height="785" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h3><a href="https://logosroboticsgroup.github.io/A2World/" target="_blank" rel="noreferrer">Learning Transferable Dynamics Priors from Action to World Modeling</a></h3>
+          <p class="authors"><strong>Ze Huang*</strong>, Jiahui Zhang*, Hairuo Liu*, Chenxi Zhang, Ran Cheng, and Li Zhang</p>
+          <p class="resources">
+            <em><abbr title="European Conference on Computer Vision">ECCV</abbr> 2026</em>
+            <a href="https://logosroboticsgroup.github.io/A2World/" target="_blank" rel="noreferrer">Project</a>
+            <a href="https://arxiv.org/pdf/2606.29501" target="_blank" rel="noreferrer">PDF</a>
+            <a class="figure-link" href="assets/teasers/a2world.webp">Figure</a>
+          </p>
+          <ul class="pub-keywords" aria-label="Research keywords">
+            <li>Action World Models</li>
+            <li>World Action Policies</li>
+            <li>Large-Scale Pretraining</li>
+          </ul>
+        </div>
+      </article>
+
+      <article id="uniugg">
+        <a class="pub-teaser" href="https://fudan-zvg.github.io/UniUGG/" target="_blank" rel="noreferrer" aria-label="Open the UniUGG project page">
+          <img src="assets/teasers/uniugg.webp" alt="UniUGG framework overview" width="1400" height="660" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h3><a href="https://fudan-zvg.github.io/UniUGG/" target="_blank" rel="noreferrer">UniUGG: Unified 3D Understanding and Generation via Geometric-Semantic Encoding</a></h3>
+          <p class="authors">Yueming Xu*, Jiahui Zhang*, <strong>Ze Huang*</strong>, Yurui Chen, Yanpeng Zhou, Zhenyu Chen, Yu-Jie Yuan, Pengxiang Xia, Guowei Huang, Xinyue Cai, Zhongang Qi, Xingyue Quan, Jianye Hao, Hang Xu, and Li Zhang</p>
+          <p class="resources">
+            <em><abbr title="International Conference on Learning Representations">ICLR</abbr> 2026</em>
+            <a href="https://fudan-zvg.github.io/UniUGG/" target="_blank" rel="noreferrer">Project</a>
+            <a href="https://arxiv.org/pdf/2508.11952" target="_blank" rel="noreferrer">PDF</a>
+            <a class="figure-link" href="assets/teasers/uniugg.webp">Figure</a>
+          </p>
+          <ul class="pub-keywords" aria-label="Research keywords">
+            <li>Unified 3D Understanding and Generation</li>
+            <li>3D Understanding</li>
+            <li>3D Generation</li>
+            <li>Large Language Models</li>
+          </ul>
+        </div>
+      </article>
+
+      <article id="ms-road">
+        <a class="pub-teaser" href="https://dl.acm.org/doi/pdf/10.1145/3746027.3754831" target="_blank" rel="noreferrer" aria-label="Open the MS-Road paper">
+          <img src="assets/teasers/ms-road.webp" alt="MS-Road reconstruction overview" width="1400" height="470" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h3><a href="https://dl.acm.org/doi/pdf/10.1145/3746027.3754831" target="_blank" rel="noreferrer">MS-Road: Towards Spatiotemporal-Consistent Large-Scale Road Reconstruction</a></h3>
+          <p class="authors"><strong>Ze Huang</strong>, Zhongyang Xiao, Mingliang Song, Yu Fang, Hongyuan Yuan, Li Sun, and Li Zhang</p>
+          <p class="resources">
+            <em><abbr title="ACM International Conference on Multimedia">ACM MM</abbr> 2025</em>
+            <a href="https://dl.acm.org/doi/pdf/10.1145/3746027.3754831" target="_blank" rel="noreferrer">PDF</a>
+            <a class="figure-link" href="assets/teasers/ms-road.webp">Figure</a>
+          </p>
+          <ul class="pub-keywords" aria-label="Research keywords">
+            <li>Autonomous Driving</li>
+            <li>Scene Reconstruction</li>
+          </ul>
+        </div>
+      </article>
+
+      <article id="4d-vla">
+        <a class="pub-teaser" href="https://github.com/fudan-zvg/4D-VLA" target="_blank" rel="noreferrer" aria-label="Open the 4D-VLA project page">
+          <img src="assets/teasers/4d-vla.webp" alt="4D-VLA framework overview" width="1400" height="820" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h3><a href="https://github.com/fudan-zvg/4D-VLA" target="_blank" rel="noreferrer">4D-VLA: Spatiotemporal Vision-Language-Action Pretraining with Cross-Scene Calibration</a></h3>
+          <p class="authors">Jiahui Zhang, Yurui Chen, Yueming Xu, <strong>Ze Huang</strong>, Yanpeng Zhou, Yu-Jie Yuan, Xinyue Cai, Guowei Huang, Xingyue Quan, Hang Xu, and Li Zhang</p>
+          <p class="resources">
+            <em><abbr title="Advances in Neural Information Processing Systems">NeurIPS</abbr> 2025</em>
+            <a href="https://github.com/fudan-zvg/4D-VLA" target="_blank" rel="noreferrer">Code</a>
+            <a href="https://arxiv.org/pdf/2506.22242" target="_blank" rel="noreferrer">PDF</a>
+            <a class="figure-link" href="assets/teasers/4d-vla.webp">Figure</a>
+          </p>
+          <ul class="pub-keywords" aria-label="Research keywords">
+            <li>Vision-Language-Action Policies</li>
+          </ul>
+        </div>
+      </article>
+
+      <article id="spar">
+        <a class="pub-teaser" href="https://logosroboticsgroup.github.io/SPAR/" target="_blank" rel="noreferrer" aria-label="Open the SPAR project page">
+          <img src="assets/teasers/spar.webp" alt="SPAR dataset and benchmark overview" width="1400" height="663" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h3><a href="https://logosroboticsgroup.github.io/SPAR/" target="_blank" rel="noreferrer">From Flatland to Space: Teaching Vision-Language Models to Perceive and Reason in 3D</a></h3>
+          <p class="authors">Jiahui Zhang, Yurui Chen, Yanpeng Zhou, Yueming Xu, <strong>Ze Huang</strong>, Jilin Mei, Junhui Chen, Yu-Jie Yuan, Xinyue Cai, Guowei Huang, Xingyue Quan, Hang Xu, and Li Zhang</p>
+          <p class="resources">
+            <em><abbr title="Advances in Neural Information Processing Systems">NeurIPS</abbr> 2025</em>
+            <a href="https://logosroboticsgroup.github.io/SPAR/" target="_blank" rel="noreferrer">Project</a>
+            <a href="https://proceedings.neurips.cc/paper_files/paper/2025/file/e3a0db7c0a191854c176af1d20cdec80-Paper-Datasets_and_Benchmarks_Track.pdf" target="_blank" rel="noreferrer">PDF</a>
+            <a class="figure-link" href="assets/teasers/spar.webp">Figure</a>
+          </p>
+          <ul class="pub-keywords" aria-label="Research keywords">
+            <li>Large Language Models</li>
+            <li>Spatial Reasoning</li>
+            <li>Spatial Reasoning Benchmark</li>
+            <li>Spatial Reasoning Dataset</li>
+          </ul>
+        </div>
+      </article>
+
+      <article id="teach-and-repeat">
+        <a class="pub-teaser" href="https://eprints.whiterose.ac.uk/id/eprint/235072/1/adv%20%20robot%20%20res%20-%202025%20-%20Ling%20-%20Improving%20the%20Robustness%20of%20Visual%20Teach%E2%80%90and%E2%80%90Repeat%20Navigation%20Using%20Drift%20Error%20Correction.pdf" target="_blank" rel="noreferrer" aria-label="Open the visual teach-and-repeat navigation paper">
+          <img src="assets/teasers/teach-and-repeat.webp" alt="Visual teach-and-repeat navigation overview" width="1400" height="761" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h3><a href="https://eprints.whiterose.ac.uk/id/eprint/235072/1/adv%20%20robot%20%20res%20-%202025%20-%20Ling%20-%20Improving%20the%20Robustness%20of%20Visual%20Teach%E2%80%90and%E2%80%90Repeat%20Navigation%20Using%20Drift%20Error%20Correction.pdf" target="_blank" rel="noreferrer">Improving the Robustness of Visual Teach-and-Repeat Navigation Using Drift Error Correction and Event-based Vision for Low-light Environments</a></h3>
+          <p class="authors">Fuhai Ling*, <strong>Ze Huang*</strong>, and Tony J. Prescott</p>
+          <p class="resources">
+            <em>Advanced Robotics Research 2025</em>
+            <a href="https://eprints.whiterose.ac.uk/id/eprint/235072/1/adv%20%20robot%20%20res%20-%202025%20-%20Ling%20-%20Improving%20the%20Robustness%20of%20Visual%20Teach%E2%80%90and%E2%80%90Repeat%20Navigation%20Using%20Drift%20Error%20Correction.pdf" target="_blank" rel="noreferrer">PDF</a>
+            <a class="figure-link" href="assets/teasers/teach-and-repeat.webp">Figure</a>
+          </p>
+          <ul class="pub-keywords" aria-label="Research keywords">
+            <li>Visual Teach-and-Repeat</li>
+            <li>Event Cameras</li>
+            <li>Low-Light Navigation</li>
+          </ul>
+        </div>
+      </article>
+
+      <article id="cross-modal-localization">
+        <a class="pub-teaser" href="https://openreview.net/pdf?id=X7r5WwNXQT" target="_blank" rel="noreferrer" aria-label="Open the cross-modal localization paper">
+          <img src="assets/teasers/cross-modal-localization.webp" alt="Cross-modal camera and point-cloud localization pipeline" width="1400" height="724" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h3><a href="https://openreview.net/pdf?id=X7r5WwNXQT" target="_blank" rel="noreferrer">A Hybrid Approach for Cross-modality Pose Estimation Between Camera and Point Cloud</a></h3>
+          <p class="authors"><strong>Ze Huang</strong>, Li Sun, Qibin He, Zhongyang Xiao, Xinhui Bai, Hongyuan Yuan, Songzhi Su, and Li Zhang</p>
+          <p class="resources">
+            <em><abbr title="IEEE Robotics and Automation Letters">RA-L</abbr> 2024</em>
+            <a href="https://openreview.net/pdf?id=X7r5WwNXQT" target="_blank" rel="noreferrer">PDF</a>
+            <a class="figure-link" href="assets/teasers/cross-modal-localization.webp">Figure</a>
+          </p>
+          <ul class="pub-keywords" aria-label="Research keywords">
+            <li>Autonomous Driving</li>
+            <li>Localization</li>
+            <li>Cross-Modal Localization</li>
+          </ul>
+        </div>
+      </article>
+
+      <article id="wovogen">
+        <a class="pub-teaser" href="https://github.com/fudan-zvg/WoVoGen" target="_blank" rel="noreferrer" aria-label="Open the WoVoGen project page">
+          <img src="assets/teasers/wovogen.webp" alt="WoVoGen architecture overview" width="1400" height="652" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h3><a href="https://github.com/fudan-zvg/WoVoGen" target="_blank" rel="noreferrer">WoVoGen: World Volume-aware Diffusion for Controllable Multi-camera Driving Scene Generation</a></h3>
+          <p class="authors">Jiachen Lu, <strong>Ze Huang</strong>, Jiahui Zhang, Zeyu Yang, and Li Zhang</p>
+          <p class="resources">
+            <em><abbr title="European Conference on Computer Vision">ECCV</abbr> 2024</em>
+            <a href="https://github.com/fudan-zvg/WoVoGen" target="_blank" rel="noreferrer">Code</a>
+            <a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/10410.pdf" target="_blank" rel="noreferrer">PDF</a>
+            <a class="figure-link" href="assets/teasers/wovogen.webp">Figure</a>
+          </p>
+          <ul class="pub-keywords" aria-label="Research keywords">
+            <li>World Models</li>
+            <li>Autonomous Driving</li>
+            <li>Controllable Video Generation</li>
+          </ul>
+        </div>
+      </article>
+
+      <article id="orientation">
+        <a class="pub-teaser" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=10610015" target="_blank" rel="noreferrer" aria-label="Open the road-intersection mapping paper">
+          <img src="assets/teasers/orientation.webp" alt="Road intersection identification and mapping overview" width="1400" height="449" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h3><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=10610015" target="_blank" rel="noreferrer">Orientation-Aware Multi-Modal Learning for Road Intersection Identification and Mapping</a></h3>
+          <p class="authors">Qibin He, Zhongyang Xiao, <strong>Ze Huang</strong>, Hongyuan Yuan, and Li Sun</p>
+          <p class="resources">
+            <em><abbr title="IEEE International Conference on Robotics and Automation">ICRA</abbr> 2024</em>
+            <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=10610015" target="_blank" rel="noreferrer">PDF</a>
+            <a class="figure-link" href="assets/teasers/orientation.webp">Figure</a>
+          </p>
+          <ul class="pub-keywords" aria-label="Research keywords">
+            <li>Road Intersection Recognition</li>
+            <li>Vectorized Mapping</li>
+          </ul>
+        </div>
+      </article>
+
+      <article id="eventpoint">
+        <a class="pub-teaser" href="https://openaccess.thecvf.com/content/WACV2023/papers/Huang_EventPoint_Self-Supervised_Interest_Point_Detection_and_Description_for_Event-Based_Camera_WACV_2023_paper.pdf" target="_blank" rel="noreferrer" aria-label="Open the EventPoint paper">
+          <img src="assets/teasers/eventpoint.webp" alt="EventPoint feature extraction pipeline" width="1400" height="628" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h3><a href="https://openaccess.thecvf.com/content/WACV2023/papers/Huang_EventPoint_Self-Supervised_Interest_Point_Detection_and_Description_for_Event-Based_Camera_WACV_2023_paper.pdf" target="_blank" rel="noreferrer">EventPoint: Self-Supervised Interest Point Detection and Description for Event-based Camera</a></h3>
+          <p class="authors"><strong>Ze Huang</strong>, Li Sun, Cheng Zhao, Song Li, and Songzhi Su</p>
+          <p class="resources">
+            <em><abbr title="IEEE/CVF Winter Conference on Applications of Computer Vision">WACV</abbr> 2023</em>
+            <a href="https://openaccess.thecvf.com/content/WACV2023/papers/Huang_EventPoint_Self-Supervised_Interest_Point_Detection_and_Description_for_Event-Based_Camera_WACV_2023_paper.pdf" target="_blank" rel="noreferrer">PDF</a>
+            <a class="figure-link" href="assets/teasers/eventpoint.webp">Figure</a>
+          </p>
+          <ul class="pub-keywords" aria-label="Research keywords">
+            <li>Event Cameras</li>
+            <li>Local Feature Extraction</li>
+          </ul>
+        </div>
+      </article>
+
+      <article id="vefnet">
+        <a class="pub-teaser" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=9897492" target="_blank" rel="noreferrer" aria-label="Open the VEFNet paper">
+          <img src="assets/teasers/vefnet.webp" alt="VEFNet event-RGB fusion architecture" width="1400" height="377" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h3><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=9897492" target="_blank" rel="noreferrer">VEFNet: An Event-RGB Cross Modality Fusion Network for Visual Place Recognition</a></h3>
+          <p class="authors"><strong>Ze Huang</strong>, Rui Huang, Li Sun, Cheng Zhao, Min Huang, and Songzhi Su</p>
+          <p class="resources">
+            <em><abbr title="IEEE International Conference on Image Processing">ICIP</abbr> 2022</em>
+            <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=9897492" target="_blank" rel="noreferrer">PDF</a>
+            <a class="figure-link" href="assets/teasers/vefnet.webp">Figure</a>
+          </p>
+          <ul class="pub-keywords" aria-label="Research keywords">
+            <li>Event Cameras</li>
+            <li>Multimodal Fusion</li>
+            <li>Visual Place Recognition</li>
+          </ul>
+        </div>
+      </article>
+
+      <article id="faster">
+        <a class="pub-teaser" href="https://arxiv.org/pdf/2211.14864" target="_blank" rel="noreferrer" aria-label="Open the lightweight place-recognition paper">
+          <img src="assets/teasers/faster.webp" alt="Lightweight visual place-recognition pipeline" width="1400" height="426" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h3><a href="https://arxiv.org/pdf/2211.14864" target="_blank" rel="noreferrer">A Faster, Lighter, and Stronger Deep Learning-Based Approach for Place Recognition</a></h3>
+          <p class="authors">Rui Huang, <strong>Ze Huang</strong>, and Songzhi Su</p>
+          <p class="resources">
+            <em><abbr title="Chinese Conference on Computer Supported Cooperative Work and Social Computing">ChineseCSCW</abbr> 2022</em>
+            <a href="https://arxiv.org/pdf/2211.14864" target="_blank" rel="noreferrer">PDF</a>
+            <a class="figure-link" href="assets/teasers/faster.webp">Figure</a>
+          </p>
+          <ul class="pub-keywords" aria-label="Research keywords">
+            <li>Visual Place Recognition</li>
+            <li>Lightweight Models</li>
+          </ul>
+        </div>
+      </article>
+
+      <article id="vvloc">
+        <a class="pub-teaser" href="https://arxiv.org/pdf/2602.00810" target="_blank" rel="noreferrer" aria-label="Open the VVLoc paper">
+          <img src="assets/teasers/vvloc.webp" alt="VVLoc visual localization overview" width="1400" height="416" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h3><a href="https://arxiv.org/pdf/2602.00810" target="_blank" rel="noreferrer">VVLoc: Prior-free 3-DoF Vehicle Visual Localization</a></h3>
+          <p class="authors"><strong>Ze Huang</strong>, Zhongyang Xiao, Mingliang Song, Longan Yang, Hongyuan Yuan, and Li Sun</p>
+          <p class="resources">
+            <em>arXiv preprint</em>
+            <a href="https://arxiv.org/pdf/2602.00810" target="_blank" rel="noreferrer">PDF</a>
+            <a class="figure-link" href="assets/teasers/vvloc.webp">Figure</a>
+          </p>
+          <ul class="pub-keywords" aria-label="Research keywords">
+            <li>Autonomous Driving</li>
+            <li>Vision-Only Localization</li>
+            <li>Global Localization</li>
+            <li>Local Localization</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <footer><a href="#top">Back to top</a></footer>
+  </main>
+</body>
+</html>

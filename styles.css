@@ -1,0 +1,337 @@
+@font-face {
+  font-family: Lato;
+  src: url("assets/fonts/lato-400.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Lato;
+  src: url("assets/fonts/lato-700.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* Keep the name legible on devices without a Chinese system font. */
+@font-face {
+  font-family: "Noto Sans SC";
+  src: url("assets/fonts/noto-name.ttf") format("truetype");
+  unicode-range: U+6CFD, U+9EC4;
+  font-display: swap;
+}
+
+body {
+  margin: 0;
+  background: white;
+  color: #202124;
+  font: 16px/1.5 Lato, Arial, sans-serif;
+}
+
+main {
+  width: min(840px, 90%);
+  margin: 52px auto;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+a {
+  color: #1263aa;
+  text-decoration: none;
+  text-underline-offset: 0.16em;
+}
+
+a:hover, a:focus-visible {
+  text-decoration: underline;
+}
+
+:target {
+  scroll-margin-top: 24px;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+header {
+  display: grid;
+  grid-template-columns: 1fr 190px;
+  gap: 18px 44px;
+  align-items: center;
+}
+
+.identity {
+  text-align: center;
+}
+
+h1, h2 {
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 34px;
+}
+
+h1 span {
+  font: 0.78em/1 "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  margin-left: 5px;
+}
+
+nav {
+  margin-top: 10px;
+  font-size: 15px;
+}
+
+nav a, .resources a {
+  display: inline-block;
+}
+
+nav a + a::before, .resources a + a::before {
+  content: "/";
+  display: inline-block;
+  color: #999;
+  margin: 0 9px 0 6px;
+}
+
+.portrait {
+  grid-column: 2;
+  grid-row: 1 / 3;
+}
+
+.bio p, .authors {
+  text-wrap: pretty;
+}
+
+.bio p + p {
+  margin-top: 12px;
+}
+
+section {
+  margin-top: 42px;
+}
+
+h2 {
+  font-size: 25px;
+}
+
+.note, footer {
+  color: #595959;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+article {
+  display: grid;
+  grid-template-columns: 24% 1fr;
+  align-items: center;
+  gap: 26px;
+  margin-top: 32px;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+h3 {
+  font-size: 17px;
+  line-height: 1.35;
+  text-wrap: pretty;
+}
+
+.authors, .resources {
+  margin-top: 5px;
+}
+
+.pub-keywords {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.3em;
+  margin: 5px 0 0;
+  padding: 0;
+  list-style: none;
+  color: #555e68;
+  font-size: 14px;
+}
+
+.pub-keywords li:not(:last-child)::after {
+  content: ",";
+}
+
+abbr[title] {
+  text-decoration: none;
+}
+
+.resources em {
+  margin-right: 12px;
+}
+
+.resources .figure-link {
+  display: none;
+}
+
+#openhumaniom {
+  grid-template-columns: 34% 1fr;
+  margin-top: 18px;
+}
+
+#humaniom p {
+  margin-top: 8px;
+  text-wrap: pretty;
+}
+
+.report-demos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.report-demo {
+  font-size: 14px;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+
+.report-demo small {
+  display: block;
+  color: #555e68;
+  font-size: 13px;
+  margin-top: 3px;
+}
+
+.report-demo span {
+  display: block;
+  position: relative;
+  margin-bottom: 6px;
+}
+
+.report-demo span::after {
+  content: "";
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: rgb(0 0 0 / 65%) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Cpath d='M10 7L20 13L10 19Z' fill='white'/%3E%3C/svg%3E");
+}
+
+.demo-player {
+  width: min(92vw, 960px);
+  padding: 0;
+  border: 0;
+}
+
+.demo-player::backdrop {
+  background: rgb(0 0 0 / 75%);
+}
+
+.demo-player form {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 4px 6px 14px;
+  font-size: 14px;
+}
+
+.demo-player button {
+  flex: 0 0 44px;
+  height: 44px;
+  border: none;
+  background: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.demo-player video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 70dvh;
+  background: black;
+}
+
+footer {
+  margin-top: 38px;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  header {
+    grid-template-columns: 1fr 138px;
+    gap: 20px;
+  }
+
+  .portrait {
+    grid-row: 1;
+  }
+
+  .bio {
+    grid-column: 1 / -1;
+  }
+
+  #openhumaniom, .report-demos {
+    gap: 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  main {
+    margin: 28px auto;
+  }
+
+  header {
+    grid-template-columns: 1fr 24%;
+    gap: 20px 12px;
+  }
+
+  .identity {
+    text-align: left;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  nav {
+    font-size: 14px;
+  }
+
+  nav a:first-child {
+    display: block;
+    width: fit-content;
+    margin-bottom: 3px;
+  }
+
+  nav a:nth-child(2)::before {
+    content: none;
+  }
+
+  section {
+    margin-top: 30px;
+  }
+
+  article {
+    display: block;
+    margin-top: 25px;
+  }
+
+  #openhumaniom {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .report-demos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .resources .figure-link {
+    display: inline-block;
+  }
+
+  .pub-teaser {
+    display: none;
+  }
+}
