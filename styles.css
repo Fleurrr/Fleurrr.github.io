@@ -180,11 +180,27 @@ abbr[title] {
   text-wrap: pretty;
 }
 
+.demo-heading {
+  margin: 22px 0 10px;
+  font-size: 15px;
+}
+
+.demo-heading span {
+  margin-left: 8px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #555e68;
+}
+
+.report-demos img {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
 .report-demos {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 16px;
-  margin-top: 22px;
 }
 
 .report-demo {
@@ -257,6 +273,17 @@ footer {
   text-align: center;
 }
 
+@media (max-width: 930px) {
+  #humaniom .resources em {
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  #humaniom .resources a + a::before {
+    margin: 0 5px 0 2px;
+  }
+}
+
 @media (max-width: 760px) {
   header {
     grid-template-columns: 1fr 138px;
@@ -321,6 +348,11 @@ footer {
     display: flex;
     flex-direction: column-reverse;
     align-items: stretch;
+  }
+
+  .demo-heading span {
+    display: block;
+    margin: 3px 0 0;
   }
 
   .report-demos {

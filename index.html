@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ze Huang is a PhD candidate at Fudan University working on embodied AI, world models, and robot learning.">
+  <meta name="description" content="Ze Huang is a PhD candidate at Fudan University working on pretraining for embodied AI, world models, and robot learning.">
   <meta name="author" content="Ze Huang">
   <title>Ze Huang | Fudan University</title>
-  <link rel="stylesheet" href="styles.css?v=plain-3">
+  <link rel="stylesheet" href="styles.css?v=plain-4">
   <script src="humaniom.js?v=g1" defer></script>
 </head>
 <body>
@@ -28,9 +28,10 @@
           School of Data Science in Shanghai. I’ve interned at Huawei, NIO, and PHYMI.
         </p>
         <p id="research">
-          My research spans embodied AI, world models, and robot learning. I’ve also
-          worked on 3D vision, scene generation, and perception for autonomous driving.
-          My current focus is pretraining foundation models for embodied AI.
+          I work on embodied AI, world models, and robot learning. My recent work on
+          <a href="#openhumaniom">OpenHumaniom</a> focuses on pretraining foundation
+          models with human and robot demonstrations. I’ve also worked on 3D vision,
+          scene generation, and perception for autonomous driving.
         </p>
         <p>
           I expect to graduate in June 2027 and am <strong>looking for research and
@@ -40,44 +41,50 @@
     </header>
 
     <section id="technical-reports" aria-labelledby="reports-title">
-      <h2 id="reports-title">Technical Report Preview</h2>
+      <h2 id="reports-title">Technical Reports</h2>
       <article id="openhumaniom" aria-labelledby="openhumaniom-title">
-        <a class="report-demo" href="assets/humaniom/long-horizon.mp4">
-          <span><img src="assets/humaniom/long-horizon.jpg" width="1280" height="720" alt=""></span>
-          G1 makes the bed, loads the washer, and fetches water in one continuous run.
-          <small>2 min 45 sec · 57-second replay</small>
+        <a class="report-demo" href="assets/humaniom/openhumaniom.mp4">
+          <span><img src="assets/humaniom/openhumaniom.jpg" width="1920" height="1080" alt=""></span>
+          Watch the full demo · 3:23
         </a>
         <div id="humaniom">
-          <h3 id="openhumaniom-title">OpenHumaniom: A Foundation Model for Humanoid Robots</h3>
-          <p>
-            OpenHumaniom combines a video generator with a vision-language model.
-            Given camera views and an instruction, it jointly predicts future video
-            and the robot’s whole-body and hand movements.
+          <h3 id="openhumaniom-title"><a href="https://logosintelligence.ai/research/openhumaniom/">OpenHumaniom: A Foundation Model for Humanoids and Beyond</a></h3>
+          <p class="resources">
+            <em>Logos Intelligence Lab, 2026</em>
+            <a href="https://logosintelligence.ai/research/openhumaniom/">Report</a>
+            <a href="https://github.com/LogosIntelligenceLab/OpenHumaniom">Code &amp; models</a>
+            <a href="https://github.com/LogosIntelligenceLab/Humaniom-Motion">Humaniom-Motion</a>
           </p>
           <p>
-            Our four pretraining stages used over 150,000 hours of human and robot data
-            across more than 100 robot embodiments. We used 12.44 hours of demonstrations
-            for Unitree G1 post-training.
+            OpenHumaniom predicts future video and robot actions together. After fine-tuning,
+            the same base model can control a humanoid making a bed or a robot arm
+            picking items off a moving conveyor.
+          </p>
+          <p>
+            We used over 150,000 hours of human and robot data across four pretraining
+            stages, covering more than 100 robot embodiments.
           </p>
           <p><strong>Core contributor</strong> to the data pipeline, pretraining, and pretraining infrastructure.</p>
         </div>
       </article>
+      <h3 class="demo-heading">Unitree G1 demonstrations <span>12.44 hours of G1 post-training data</span></h3>
       <div class="report-demos">
-        <a class="report-demo" href="assets/humaniom/g1-switch.mp4">
-          <span><img src="assets/humaniom/g1-switch.jpg" width="1280" height="720" loading="lazy" alt=""></span>
-          Switching tasks on command
+        <a class="report-demo" href="assets/humaniom/g1-home.mp4">
+          <span><img src="assets/humaniom/g1-home.webp" width="1920" height="1080" loading="lazy" alt=""></span>
+          Household tasks in one run
+          <small>2:45 run · 57s replay</small>
         </a>
-        <a class="report-demo" href="assets/humaniom/bedding.mp4">
-          <span><img src="assets/humaniom/bedding.jpg" width="1280" height="720" loading="lazy" alt=""></span>
-          Straightening the duvet
+        <a class="report-demo" href="assets/humaniom/bags.mp4">
+          <span><img src="assets/humaniom/bags.jpg" width="1280" height="720" loading="lazy" alt=""></span>
+          Carrying a bag to a shelf
         </a>
-        <a class="report-demo" href="assets/humaniom/washer.mp4">
-          <span><img src="assets/humaniom/washer.jpg" width="1280" height="720" loading="lazy" alt=""></span>
-          Loading the washer
+        <a class="report-demo" href="assets/humaniom/pillow.mp4">
+          <span><img src="assets/humaniom/pillow.webp" width="720" height="450" loading="lazy" alt=""></span>
+          Picking up a fallen pillow
         </a>
-        <a class="report-demo" href="assets/humaniom/fridge.mp4">
-          <span><img src="assets/humaniom/fridge.jpg" width="1280" height="720" loading="lazy" alt=""></span>
-          Fetching water from the fridge
+        <a class="report-demo" href="assets/humaniom/towel.mp4">
+          <span><img src="assets/humaniom/towel.jpg" width="1280" height="720" loading="lazy" alt=""></span>
+          Putting towels in a basket
         </a>
       </div>
       <dialog class="demo-player" aria-labelledby="demo-title">
